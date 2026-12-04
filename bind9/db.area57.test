@@ -1,0 +1,14 @@
+$TTL    604800
+@       IN      SOA     london.area57.test. root.area57.test. (
+                              2024120401 ; Serial
+                                  604800 ; Refresh
+                                   86400 ; Retry
+                                 2419200 ; Expire
+                                  604800 ) ; Negative Cache TTL
+;
+@       IN      NS      london.area57.test.
+london  IN      A       192.168.15.220
+berlin  IN      A       192.168.15.221
+tokyo   IN      A       192.168.15.222
+rome    IN      A       192.168.15.223
+madrid  IN      A       192.168.15.227
