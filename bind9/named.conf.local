@@ -1,0 +1,4 @@
+zone "area57.test" {
+    type master;
+    file "/etc/bind/db.area57.test";
+};
